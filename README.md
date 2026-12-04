@@ -1,5 +1,12 @@
 # eyelet
 
+> [!NOTE]
+> New development is happening in
+> [eyemind](https://github.com/eyereasoner/eyemind).
+> `eyemind program.pl` compiles and runs a Prolog program of its
+> [pure subset](https://eyereasoner.github.io/eyemind/PL-SPEC), and
+> `eyemind --program program.pl` prints the compiled program.
+
 ## eye reasoning in prolog
 
 - besides top-down reasoning with `conclusion :- premise` rules, eyelet also supports bottom-up reasoning with `conclusion :+ premise` rules
